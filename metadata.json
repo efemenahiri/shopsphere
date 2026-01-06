@@ -1,0 +1,7 @@
+{
+  "name": "ShopSphere - Premium E-commerce Experience",
+  "description": "A visually striking, modern e-commerce platform featuring a personalized AI shopping assistant, real-time filtering, and a seamless checkout UI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
